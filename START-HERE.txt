@@ -1,0 +1,28 @@
+﻿NextOrder v2.2.0 - React Native + Web source (full local-first client)
+
+VS CODE LIVE CHECK:
+  1. Open THIS folder in VS Code.
+  2. Terminal: npm install
+  3. Terminal: npm run web
+  4. Browser: http://localhost:19006
+
+Web and Android work the same way: connect store, SQLite data, orders/products,
+customers, offline queue. Credentials are AES-GCM encrypted in the browser.
+Every WooCommerce order is stored as the COMPLETE API response (raw JSON),
+plus typed fields. Order details show meta/coupons/fees/taxes/refunds and
+a "View full WooCommerce response" button.
+Icons use polished gradient tiles, soft gloss highlights and refined bottom nav.
+
+WEB TIP: use the install icon in the address bar/header (Chrome-style PWA)
+to install NextOrder on your desktop or phone home screen. Keep NextOrder open
+in ONE browser tab. If a second tab says "One tab at a time", close the first
+tab and press "Try again" in the second.
+
+ANDROID BUILD:
+  1. npm install
+  2. Android Studio > File > Open > select the "android" folder.
+  3. Gradle sync > Run / Build > Generate Signed APK.
+  4. After JS changes: npx expo prebuild --platform android
+
+NOTE: use a WordPress Application Password, not the normal login password.
+No EAS / Cloudflare / account needed to build.
